@@ -62,7 +62,6 @@ fake-news-detection/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/Ujjwal-eng/fake_news_detection.git
 cd fake_news_detection
 ```
 
